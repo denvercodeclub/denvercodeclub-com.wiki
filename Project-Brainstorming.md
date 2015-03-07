@@ -1,2 +1,33 @@
-- Crowd-Sourced Resume Reviews
-    - Similar to the [Invision comp review app](http://invisionapp.com), the app would allow for users to upload a basic image of their resume and have it critiqued by other users
+## Crowd-Sourced Resume Reviews
+- Similar to the [Invision comp review app](http://invisionapp.com), the app would allow for users to upload a basic image of their resume and have it critiqued by other users
+
+## denvercodeclub.com
+- What is the group? What’s the point?
+     - What do we do?
+          - Study group - sit down, go through work
+               - Syllabus is great, nice to have a plan
+               - Study hall - nice to have place to study
+     - How to join
+     - Information on events
+          - Where we’re meeting
+          - What we’re doing this week
+          - Parking
+          - Who’s attending
+          - What to bring
+          - Prerequisites
+          - Photo of organizer
+          - 
+- About Page
+     - History
+     - Pictures
+     - Stats of the group
+          - Skills histogram
+          - Top ten attendees
+- [Jobs]
+- Sponsors
+     - How to sponsor
+- Contact 
+     - Format for the project:
+          - Define the project
+          - Study
+          - Apply education to the project
