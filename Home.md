@@ -96,5 +96,6 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
 - [ ] Launch
 - [ ] Group Review
     - [ ] Lessons Learned
+    - [ ] Compare estimations to actual time
 
 [Planning Guide](http://www.smashingmagazine.com/2011/06/09/a-comprehensive-website-planning-guide/).
