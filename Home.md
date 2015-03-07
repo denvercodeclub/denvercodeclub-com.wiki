@@ -69,7 +69,7 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
             - [Meetup.com API](http://www.meetup.com/meetup_api/)
             - Basic API via Laravel/MySQL or Express/MongoDB
         - [ ] Content Relationships
-            - Entity-Relationaship Diagram / Database Schema
+            - Entity-Relationship Diagram / Database Schema
         - [ ] Estimates
             - [ ] Create tickets
                 - Keep track of time spent
