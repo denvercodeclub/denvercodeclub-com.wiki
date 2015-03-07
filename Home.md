@@ -23,11 +23,11 @@ If you are interested in being involved with the project, please notify the Lead
 | Alex | --- |
 
 ## Tools
-- [GitHub Wiki](https://github.com/denvercodeclub/group-project/wiki) for documentation
+- [GitHub Wiki](https://github.com/denvercodeclub/denvercodeclub-com/wiki) for documentation
 - [Gitter Chat](https://gitter.im/denvercodeclub/denvercodeclub-com?utm_source=share-link&utm_medium=link&utm_campaign=share-link) for discussion [![Join the chat at https://gitter.im/denvercodeclub/denvercodeclub-com](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/denvercodeclub/denvercodeclub-com?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
     - Requires user be added to the [DCC Github organization](http://github.com/denvercodeclub)
     - Requires [Gitter chat client](https://gitter.im)
-- [GitHub Issues](https://github.com/denvercodeclub/group-project/issues) for logging of bugs
+- [GitHub Issues](https://github.com/denvercodeclub/denvercodeclub-com/issues) for logging of bugs
 
 ## Standards / Guides
 We will be following the [GitHub Flow workflow](https://guides.github.com/introduction/flow/)
