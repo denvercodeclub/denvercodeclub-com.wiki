@@ -10,7 +10,7 @@ We will need the following skill sets:
 - Designers
 - QA
 
-If you are interested in being involved with the project, please create a pull request of this README document, adding yourself to the list below.
+If you are interested in being involved with the project, please notify the Lead Developer of your intention.
 
 | Name | Preferred Role |
 |---------|---------|
