@@ -1,6 +1,3 @@
-## Crowd-Sourced Resume Reviews
-- Similar to the [Invision comp review app](http://invisionapp.com), the app would allow for users to upload a basic image of their resume and have it critiqued by other users
-
 ## denvercodeclub.com
 - What is the group? What’s the point?
      - What do we do?
