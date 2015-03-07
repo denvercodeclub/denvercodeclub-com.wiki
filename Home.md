@@ -15,7 +15,7 @@ If you are interested in being involved with the project, please create a pull r
 | Name | Preferred Role |
 |---------|---------|
 | [Craig](http://github.com/cfree) | Lead Developer |
-| [Crystal](http://github.com/battygrrl7) | AngularJS, help with design, serve, CSS/Sass |
+| [Crystal](http://github.com/battygrrl7) | AngularJS, help with design, serves, CSS/Sass |
 | [Sean](http://github.com/seansean11) | AngularJS, Laravel, help with design |
 | [Mike](http://github.com/circlesix) | Wireframes, HTML, CSS, JavaScript/jQuery, QA |
 | Mohamad | HTML, CSS |
@@ -33,16 +33,16 @@ If you are interested in being involved with the project, please create a pull r
 We will be following the [GitHub Flow workflow](https://guides.github.com/introduction/flow/)
 
 ## Task List
-- Management
-    - Determine Project
-        - Determine Deliverables
-        - Define Problem
-        - Define Stakeholders
+- [ ] Management
+    - [X] Determine Project - Create a website to both advertise and inform the public about the group.
+        - [X] Determine Deliverables
+            - Deployable website
+        - [X] Define Stakeholders
             - Sponsors
             - New members
             - Current members
-    - [Needs Assessment / Discovery](https://github.com/denvercodeclub/denvercodeclub-com/wiki/Project-Discovery)
-    - Determine Tech Stack
+    - [X] [Needs Assessment / Discovery](https://github.com/denvercodeclub/denvercodeclub-com/wiki/Project-Discovery)
+    - [X] Determine Tech Stack
         - AngularJS
         - Sass
             - Susy
@@ -50,51 +50,51 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
         - Server (TBD)
             - Apache / MySQL / Laravel
             - Node.js / MongoDB / Express.js
-    - Browser support matrix
+    - [X] Browser support matrix
         - IE9+
         - Safari
         - Chrome
         - Firefox
-    - Determine style guides - When we review pull requests, not only will we be checking for correct and efficient code, but we'll be comparing it against the appropriate style guides listed below. This way, we are all adhering to the same style.
+    - [X] Determine style guides - When we review pull requests, not only will we be checking for correct and efficient code, but we'll be comparing it against the appropriate style guides listed below. This way, we are all adhering to the same style.
         - [CSS](https://github.com/necolas/idiomatic-css)
         - [JavaScript](https://github.com/rwaldron/idiomatic.js)
         - [PHP](https://make.wordpress.org/core/handbook/coding-standards/php/)
         - [HTML](https://github.com/styleguide/templates)
         - [Angular](https://github.com/johnpapa/angularjs-styleguide)
-    - Create Vagrant development box
-    - Create Site Map / Hierarchy
-    - Development Plan
-        - Features Breakdown
-        - Content Checklist
+    - [ ] Create Vagrant development box
+    - [ ] Create Site Map / Hierarchy
+    - [ ] Development Plan
+        - [ ] Features Breakdown
+        - [X] Content Checklist
             - [Meetup.com API](http://www.meetup.com/meetup_api/)
             - Basic API via Laravel/MySQL or Express/MongoDB
-        - Content Relationships
+        - [ ] Content Relationships
             - Entity-Relationaship Diagram / Database Schema
-        - Estimates
-            - Create tickets
+        - [ ] Estimates
+            - [ ] Create tickets
                 - Keep track of time spent
-            - Determine sprint schedule
-- Design
-    - Wireframes
-    - Comps
-        - Determine Grid
-- Development
-    - Project Setup
-        - Git Repo
-        - .editorconfig
-    - Markup (HTML)
-    - Styles (CSS)
-        - Style Guide / Kitchen Sink
-    - Functionality (jQuery)
-    - Data
-    - Integrating Markup / Styles / Functionality w/ CMS, etc.
-    - Testing
-        - Unit tests
-        - Provide test steps
-- Content Migration
-- QA
-- Launch
-- Group Review
-    - Lessons Learned
+            - [ ] Determine sprint schedule
+- [ ] Design
+    - [ ] Wireframes
+    - [ ] Comps
+        - [ ] Determine Grid
+- [ ] Development
+    - [ ] Project Setup
+        - [ ] Git Repo
+        - [ ] .editorconfig
+    - [ ] Markup (HTML)
+    - [ ] Styles (CSS)
+        - [ ] Kitchen Sink
+    - [ ] Functionality (jQuery)
+    - [ ] Data
+    - [ ] Integrating Markup / Styles / Functionality w/ CMS, etc.
+    - [ ] Testing
+        - [ ] Unit tests
+        - [ ] Provide test steps
+- [ ] Content Migration
+- [ ] QA
+- [ ] Launch
+- [ ] Group Review
+    - [ ] Lessons Learned
 
 [Planning Guide](http://www.smashingmagazine.com/2011/06/09/a-comprehensive-website-planning-guide/).
