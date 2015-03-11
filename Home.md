@@ -47,9 +47,9 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
         - Sass
             - Susy
         - jQuery
-        - Server (TBD)
-            - Apache / MySQL / Laravel
-            - Node.js / MongoDB / Express.js
+        - Node.js / MongoDB / Express.js 
+            - [Reference 1](https://www.codeschool.com/pluralsight-courses/building-angularjs-and-node-js-apps-with-the-mean-stack), [Reference 2](http://www.meetup.com/Node-js-Denver-Boulder/events/221006168/)
+        - Hosted on [Heroku](https://www.heroku.com/)
     - [X] Browser support matrix
         - IE9+
         - Safari
