@@ -72,10 +72,10 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
     - [ ] Development Plan
         - [X] Features Breakdown
         - [X] Content Checklist
-            - [Meetup.com API](http://www.meetup.com/meetup_api/)
-            - Basic API Express/MongoDB
-        - [ ] Content Relationships
-            - Entity-Relationship Diagram / Database Schema
+            - [X] [Meetup.com API](http://www.meetup.com/meetup_api/)
+            - [X] [Basic API Express/MongoDB](https://github.com/denvercodeclub/denvercodeclub-com/wiki/API-Endpoints)
+        - [X] Content Relationships
+            - Entity-Relationship Diagram / [Database Schema](https://github.com/denvercodeclub/denvercodeclub-com/wiki/Database-Schema)
         - [ ] Estimates
             - [ ] Create tickets
                 - Keep track of time spent
