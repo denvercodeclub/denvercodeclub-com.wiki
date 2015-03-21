@@ -67,10 +67,10 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
         - [PHP](https://make.wordpress.org/core/handbook/coding-standards/php/)
         - [HTML](https://github.com/styleguide/templates)
         - [Angular](https://github.com/johnpapa/angularjs-styleguide)
-    - [ ] Create Vagrant development box
-    - [ ] Create [Site Map / Hierarchy](https://github.com/denvercodeclub/denvercodeclub-com/wiki/Hierarchy)
+    - [~] Create Vagrant development box
+    - [X] Create [Site Map / Hierarchy](https://github.com/denvercodeclub/denvercodeclub-com/wiki/Hierarchy)
     - [ ] Development Plan
-        - [ ] Features Breakdown
+        - [X] Features Breakdown
         - [X] Content Checklist
             - [Meetup.com API](http://www.meetup.com/meetup_api/)
             - Basic API Express/MongoDB
