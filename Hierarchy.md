@@ -1,1 +1,11 @@
-asd
+- Home
+    - Upcoming Meetups
+    - Introduction
+        - Format
+        - 
+    - Sponsors
+- About
+    - History
+    - Photos
+    - (Member Statistics)
+- Contact
