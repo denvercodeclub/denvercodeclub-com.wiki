@@ -17,11 +17,11 @@
     - Markup 
             - Home
             - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/)
-                - Title
-                - Time
-                - Date
-                - Description
-                - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
+                 - Title
+                 - Time
+                 - Date
+                 - Description
+                 - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
             - Introduction (Custom API)
                 - Format (Custom API)
             - Sponsors (Custom API)
