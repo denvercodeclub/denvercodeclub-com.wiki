@@ -10,26 +10,36 @@
         - `package.json`
     - Setup MongoDB [0.5 hrs]
         - Create schema
+- Design
+    - 
 - Development
     - Tie-in project to `Vagrantfile` [2 hrs]
-    - Custom API
-        - Writing [2 hrs]
-    - Markup 
-            - Home
-            - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/)
-                - Title
-                - Time
-                - Date
-                - Description
-                - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
-            - Introduction (Custom API)
-                - Format (Custom API)
-            - Sponsors (Custom API)
-            - Contact
-                - Twitter (Custom API)
-                - Email (Custom API)
-        - About
-            - History (Custom API)
-            - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id)
-            - [Member Statistics] (Meetup API, TBD)
+    - Writing Custom API [2 hrs]
+    - Angular [10.5]
+        - Routing [0.5 hrs]
+        - Services [3 hrs]
+            - Local [1.5 hrs]
+            - Meetup [1.5 hrs]
+        - Directives [4 hrs]
+        - Controllers [3 hrs]
+    - Markup/Styles [6 hrs]
+            - Global (Header, Footer, Structure) [3 hrs]
+            - Pages
+                - Home
+                    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/)
+                        - Title
+                        - Time
+                        - Date
+                        - Description
+                        - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
+                    - Introduction (Custom API)
+                        - Format (Custom API)
+                    - Sponsors (Custom API)
+                    - Contact
+                        - Twitter (Custom API)
+                        - Email (Custom API)
+                - About
+                    - History (Custom API)
+                    - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id)
+                    - [Member Statistics] (Meetup API, TBD)
 
