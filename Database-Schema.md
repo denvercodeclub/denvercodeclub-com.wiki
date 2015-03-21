@@ -1,0 +1,15 @@
+- Page
+    - id
+    - timestamp
+    - title
+    - content
+    - sponsors
+        - id
+        - name
+        - imgSrc
+        - url
+    - contacts
+        - id
+        - title
+        - email
+
