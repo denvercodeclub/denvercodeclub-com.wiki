@@ -1,10 +1,10 @@
 - Home
-    - Upcoming Meetups (Meetup API)
+    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/)
         - Title
         - Time
         - Date
         - Description
-        - Organizer (and photo)
+        - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
     - Introduction (Custom API)
         - Format (Custom API)
     - Sponsors (Custom API)
@@ -13,5 +13,5 @@
         - Email (Custom API)
 - About
     - History (Custom API)
-    - Photos (Meetup API)
-    - [Member Statistics] (Meetup API)
+    - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id)
+    - [Member Statistics] (Meetup API, TBD)
