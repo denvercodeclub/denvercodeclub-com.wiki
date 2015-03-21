@@ -64,7 +64,6 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
     - [X] Determine style guides - When we review pull requests, not only will we be checking for correct and efficient code, but we'll be comparing it against the appropriate style guides listed below. This way, we are all adhering to the same style.
         - [CSS](https://github.com/necolas/idiomatic-css)
         - [JavaScript](https://github.com/rwaldron/idiomatic.js)
-        - [PHP](https://make.wordpress.org/core/handbook/coding-standards/php/)
         - [HTML](https://github.com/styleguide/templates)
         - [Angular](https://github.com/johnpapa/angularjs-styleguide)
     - [~] Create Vagrant development box
