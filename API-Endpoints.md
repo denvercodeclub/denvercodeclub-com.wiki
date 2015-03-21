@@ -1,5 +1,7 @@
 # Custom API Endpoints
 
-| Noun | POST | GET | PUT | DELETE |
-====================================
-|  |
+## /api/v1/
+
+| Noun | POST | GET | PUT | DELETE | Returns |
+==============================================
+|  |  | X |
