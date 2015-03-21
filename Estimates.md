@@ -22,12 +22,12 @@
             - Meetup [1.5 hrs]
         - Directives [4 hrs]
         - Controllers [3 hrs]
-    - Markup/Styles [6 hrs]
+    - Markup/Styles [? hrs]
             - Global (Header, Footer, Structure) [3 hrs]
-            - Pages
-                - Home
-                    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/)
-                        - Title
+            - Pages []
+                - Home []
+                    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/) []
+                        - Title []
                         - Time
                         - Date
                         - Description
