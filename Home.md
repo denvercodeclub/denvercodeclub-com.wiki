@@ -21,7 +21,7 @@ If you are interested in being involved with the project, please notify the Lead
 | Mohamad | HTML, CSS |
 | David | D3.js, JavaScript, HTML, CSS |
 | Alex | --- |
-| [Steve](http://github.com/winnemucca) | AngularJs, Javascript,jQuery,MongoDB,     
+| [Steve](http://github.com/winnemucca) | AngularJs, Javascript,Express,MongoDB,     
 
 ## Tools
 - [GitHub Wiki](https://github.com/denvercodeclub/denvercodeclub-com/wiki) for documentation
