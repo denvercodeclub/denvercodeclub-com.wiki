@@ -25,7 +25,7 @@ If you are interested in being involved with the project, please notify the Lead
 | [Mike](http://github.com/circlesix) | Wireframes, HTML, CSS, JavaScript/jQuery, QA |
 | Mohamad | HTML, CSS |
 | David | D3.js, JavaScript, HTML, CSS |
-| Alex | --- |
+| [Alex](http://github.com/ab7) | HTML, CSS, JS, Express, AngularJS, MongoDB |
 | [Steve](http://github.com/winnemucca) | AngularJs, Javascript,Express,MongoDB,     
 
 ## Tools
