@@ -3,8 +3,13 @@
 ## People Involved
 We will need the following skill sets:
 - Developers
-    - PHP
-    - JavaScript / jQuery / AngularJS
+    - JavaScript
+        - jQuery
+        - Node.js
+        - AngularJS
+        - D3
+        - Express.js
+        - MongoDB
     - CSS
     - HTML
 - Designers
