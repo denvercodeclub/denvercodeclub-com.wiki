@@ -4,4 +4,5 @@
 
 | Noun | POST | GET | PUT | DELETE | Returns |
 |------|------|-----|-----|--------|---------|
-| pages/:id |  | X |  |  | title, content | 
+| pages/:id | X | X |  | X | title, content | 
+| pages/ |  |  | X |  | create new |
