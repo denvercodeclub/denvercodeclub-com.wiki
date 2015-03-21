@@ -2,7 +2,6 @@
     - Upcoming Meetups
     - Introduction
         - Format
-        - 
     - Sponsors
 - About
     - History
