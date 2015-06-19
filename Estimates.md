@@ -19,22 +19,22 @@
         - Directives [4 hrs]
         - Controllers [3 hrs]
     - Markup/Styles [8.5 hrs]
-            - Global (Header, Footer, Structure) [3 hrs]
-            - Pages [5.5 hrs]
-                - Home [4 hrs]
-                    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/) [2 hrs]
-                        - Title
-                        - Time
-                        - Date
-                        - Description
-                        - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
-                    - Introduction [0.5 hrs]
-                        - Format
-                    - Sponsors [1 hr]
-                    - Contact [0.5 hrs]
-                        - Twitter
-                        - Email
-                - About [1.5 hrs]
-                    - History [0.5 hrs]
-                    - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id) [1 hr]
+        - Global (Header, Footer, Structure) [3 hrs]
+        - Pages [5.5 hrs]
+            - Home [4 hrs]
+                - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/) [2 hrs]
+                    - Title
+                    - Time
+                    - Date
+                    - Description
+                    - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
+                - Introduction [0.5 hrs]
+                    - Format
+                - Sponsors [1 hr]
+                - Contact [0.5 hrs]
+                    - Twitter
+                    - Email
+           - About [1.5 hrs]
+                - History [0.5 hrs]
+                - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id) [1 hr]
 
