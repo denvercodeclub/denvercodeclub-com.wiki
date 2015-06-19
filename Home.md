@@ -75,10 +75,10 @@ We will be following the [GitHub Flow workflow](https://guides.github.com/introd
             - [X] [Basic API Express/MongoDB](https://github.com/denvercodeclub/denvercodeclub-com/wiki/API-Endpoints)
         - [X] Content Relationships
             - Entity-Relationship Diagram / [Database Schema](https://github.com/denvercodeclub/denvercodeclub-com/wiki/Database-Schema)
-        - [ ] Estimates
-            - [ ] Create tickets
-                - Keep track of time spent
-            - [ ] Determine sprint schedule
+        - [X] Estimates
+        - [ ] Create tickets
+            - [Keep track of time spent](https://docs.google.com/spreadsheets/d/1yvNl0zydaH_AIO0AdjJzyxQPU6QYqTZESUvgZpXtlWc/edit?usp=sharing)
+        - [ ] Determine sprint schedule
 - [ ] Design
     - [ ] Wireframes
     - [ ] Comps
