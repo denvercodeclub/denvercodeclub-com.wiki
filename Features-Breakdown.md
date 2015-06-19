@@ -5,13 +5,13 @@
         - Date
         - Description
         - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
-    - Introduction (Custom API)
-        - Format (Custom API)
-    - Sponsors (Custom API)
+    - Introduction (static)
+        - Format (static)
+    - Sponsors (static)
     - Contact
-        - Twitter (Custom API)
-        - Email (Custom API)
+        - Twitter (static)
+        - Email (static)
 - About
-    - History (Custom API)
+    - History (static)
     - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id)
     - [Member Statistics] (Meetup API, TBD)
