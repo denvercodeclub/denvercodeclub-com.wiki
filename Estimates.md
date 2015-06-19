@@ -8,9 +8,8 @@
         - Bower
         - `package.json`
 - Design [3 hrs]
-- Development [23 hrs]
+- Development [21 hrs]
     - Tie-in project to `Vagrantfile` [2 hrs]
-    - Writing Custom API [2 hrs]
     - Angular [10.5]
         - Routing [0.5 hrs]
         - Services [4 hrs]
