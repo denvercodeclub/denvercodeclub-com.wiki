@@ -2,3 +2,4 @@
 - Jobs list
 - Create events (a la Meetup)
     - Ability to RSVP
+- [Member Statistics] (Meetup API, TBD)
