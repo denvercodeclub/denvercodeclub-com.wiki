@@ -1,4 +1,4 @@
-- Project (Repo) Setup [3.75]
+- Project (Repo) Setup [4.5]
     - Setup Express [1.25 hrs]
         - Yeoman generator (`yo refactoru-express`) [0.25 hrs]
         - package.json [1 hr]
@@ -35,4 +35,4 @@
                 - History [0.5 hrs]
                 - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id) [1 hr]
 
-TOTAL: 31.25 hrs
+TOTAL: 32 hrs
