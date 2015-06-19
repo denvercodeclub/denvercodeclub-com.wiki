@@ -1,45 +1,40 @@
 - Project (Repo) Setup [3.75]
     - Setup Express [1.25 hrs]
         - Yeoman generator (`yo refactoru-express`) [0.25 hrs]
-        - API Routes, `/public/main.html` [1 hr]
-        - package.json
+        - package.json [1 hr]
     - Setup Angular [2 hrs]
         - `main.html`
         - `Gulpfile.js`
         - Bower
         - `package.json`
-    - Setup MongoDB [0.5 hrs]
-        - Create schema
-- Design
-    - 
-- Development
+- Design [3 hrs]
+- Development []
     - Tie-in project to `Vagrantfile` [2 hrs]
     - Writing Custom API [2 hrs]
     - Angular [10.5]
         - Routing [0.5 hrs]
-        - Services [3 hrs]
+        - Services [4 hrs]
             - Local [1.5 hrs]
             - Meetup [1.5 hrs]
         - Directives [4 hrs]
         - Controllers [3 hrs]
-    - Markup/Styles [? hrs]
+    - Markup/Styles [8.5 hrs]
             - Global (Header, Footer, Structure) [3 hrs]
-            - Pages []
-                - Home []
-                    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/) []
-                        - Title []
+            - Pages [5.5 hrs]
+                - Home [4 hrs]
+                    - Upcoming Meetups (Meetup API; http://www.meetup.com/meetup_api/docs/2/events/) [2 hrs]
+                        - Title
                         - Time
                         - Date
                         - Description
                         - Organizer (and photo; http://www.meetup.com/meetup_api/docs/2/member/#get by event_hosts. member_id)
-                    - Introduction (Custom API)
-                        - Format (Custom API)
-                    - Sponsors (Custom API)
-                    - Contact
-                        - Twitter (Custom API)
-                        - Email (Custom API)
-                - About
-                    - History (Custom API)
-                    - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id)
-                    - [Member Statistics] (Meetup API, TBD)
+                    - Introduction [0.5 hrs]
+                        - Format
+                    - Sponsors [1 hr]
+                    - Contact [0.5 hrs]
+                        - Twitter
+                        - Email
+                - About [1.5 hrs]
+                    - History [0.5 hrs]
+                    - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id) [1 hr]
 
