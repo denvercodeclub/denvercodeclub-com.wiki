@@ -23,7 +23,6 @@ If you are interested in being involved with the project, please notify the Lead
 | [Crystal](http://github.com/battygrrl7) | AngularJS, help with design, serves, CSS/Sass |
 | [Sean](http://github.com/seansean11) | AngularJS, Laravel, help with design |
 | [Mike](http://github.com/circlesix) | Wireframes, HTML, CSS, JavaScript/jQuery, QA |
-| Mohamad | HTML, CSS |
 | David | D3.js, JavaScript, HTML, CSS |
 | [Alex](http://github.com/ab7) | HTML, CSS, JS, Express, AngularJS, MongoDB |
 | [Steve](http://github.com/winnemucca) | AngularJs, Javascript,Express,MongoDB,     
