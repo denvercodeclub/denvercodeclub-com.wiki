@@ -8,13 +8,13 @@
         - Bower
         - `package.json`
 - Design [3 hrs]
-- Development [19.5 hrs]
+- Development [24.5 hrs]
     - Tie-in project to `Vagrantfile` [2 hrs]
-    - Angular [9 hrs]
+    - Angular [14 hrs]
         - Routing [0.5 hrs]
         - Services (Meetup API) [1.5 hrs]
-        - Directives [4 hrs]
-        - Controllers [3 hrs]
+        - Directives [6 hrs]
+        - Controllers [6 hrs]
     - Markup/Styles [8.5 hrs]
         - Global (Header, Footer, Structure) [3 hrs]
         - Pages [5.5 hrs]
@@ -35,4 +35,4 @@
                 - History [0.5 hrs]
                 - Photos (Meetup API; http://www.meetup.com/meetup_api/docs/2/photos/ by photo_album_id) [1 hr]
 
-TOTAL: 26.25 hrs
+TOTAL: 31.25 hrs
