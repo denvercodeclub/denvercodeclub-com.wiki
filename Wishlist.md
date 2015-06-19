@@ -1,0 +1,4 @@
+- User authentication / profiles
+- Jobs list
+- Create events (a la Meetup)
+    - Ability to RSVP
