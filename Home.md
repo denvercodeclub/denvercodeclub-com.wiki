@@ -37,8 +37,7 @@ If you are interested in being involved with the project, please notify the Lead
 ## Standards / Guides
 We will be following the [GitHub Flow workflow](https://guides.github.com/introduction/flow/)
 
-## Waterfall Model
-- [ ] Requirements Specification
+## Requirements Specification
     - [X] Determine Project - Create a website to both advertise and inform the public about the group.
         - [X] Determine Deliverables
             - Deployable website
